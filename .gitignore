@@ -208,6 +208,28 @@ cython_debug/
 # Temporary file for partial code execution
 tempCodeRunnerFile.py
 
+# Local research data, model artifacts, and generated reports
+/artifacts/
+/data/
+*.sqlite
+*.sqlite3
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite3-wal
+*.sqlite3-shm
+.env.*
+!.env.example
+.DS_Store
+.conda-env/
+.conda-pkgs/
+
+# Internal research and planning
+/docs/
+/research/
+
+*.md
+!/README.md
+
 # Ruff stuff:
 .ruff_cache/
 
