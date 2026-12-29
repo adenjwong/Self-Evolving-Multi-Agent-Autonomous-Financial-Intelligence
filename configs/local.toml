@@ -1,0 +1,12 @@
+# The CLI validates these provisional settings; it does not run an experiment.
+[experiment]
+name = "local-research"
+mode = "paper"
+seed = 42
+
+[population]
+# For the later population milestone; agents are not implemented yet.
+size = 4
+
+[schedule]
+cadence = "daily"
