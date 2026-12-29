@@ -1,0 +1,10 @@
+name: financial-intelligence
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.12
+  - pip
+  - setuptools>=68
+  - wheel
+  - ruff>=0.9,<1
